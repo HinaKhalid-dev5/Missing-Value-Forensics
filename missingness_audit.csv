@@ -1,0 +1,10 @@
+column,missing_count,missing_percent,classification,treatment
+race,2273,2.23,MCAR,Filled with Unknown
+weight,98569,96.86,MNAR,Filled with Not Tested
+payer_code,40256,39.56,MAR,Filled with Not Recorded
+medical_specialty,49949,49.08,MAR,Filled with Not Recorded
+diag_1,21,0.02,MCAR,Filled with Unknown
+diag_2,358,0.35,MCAR,Filled with Unknown
+diag_3,1423,1.4,MCAR,Filled with Unknown
+max_glu_serum,96420,94.75,MNAR,Filled with Not Tested
+A1Cresult,84748,83.28,MNAR,Filled with Not Tested
